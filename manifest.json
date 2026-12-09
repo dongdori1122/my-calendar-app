@@ -1,0 +1,14 @@
+{
+ "name": "나만의 캘린더",
+ "short_name": "캘린더",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#03a94f",
+ "icons": [
+  {
+   "src": "apple-touch-icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
